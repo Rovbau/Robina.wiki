@@ -1,7 +1,1 @@
-Übersicht  
-
-Aufbau  
-
-Grösse  
-
-Details
+Leer
