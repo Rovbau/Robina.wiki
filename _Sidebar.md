@@ -1,4 +1,7 @@
-Übersicht
-Aufbau
-Grösse
+Übersicht  
+
+Aufbau  
+
+Grösse  
+
 Details
