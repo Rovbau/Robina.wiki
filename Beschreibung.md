@@ -1,4 +1,4 @@
-# **Aufgabenstellung**:  
+## **Aufgabenstellung**:  
 Ein Roboter der selbständig den Weg durch das Gelände findet und dabei eine Karte zeichnet um später die Daten an die Home-Basis zu senden.
 	
 ## **Version 1**:  
