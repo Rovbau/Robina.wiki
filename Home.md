@@ -16,7 +16,7 @@ Front: d=150mm mit Zahnriemen-Noppen d=155
 		Hinten: d=   85mm drehbar
 
 **Motoren**:	
-2 Getriebemotoren : 12 Volt 52rpm 6kg/cm  P/N: RP350100-0A101R Conrad
+2 Getriebemotoren : 12 Volt 52rpm 6kg/cm  P/N: RB350100-0A101R Conrad
 
 **Navigation**:	 
                 + 1 Kompass I2c   
